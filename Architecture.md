@@ -1,0 +1,1 @@
+![](blob:https://web.telegram.org/5f17564c-553e-40ed-8afc-3cd3bf37ef1a)
