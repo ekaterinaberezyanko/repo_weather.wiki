@@ -1,1 +1,1 @@
-.
+![](https://github.com/ekaterinaberezyanko/repo_weather/blob/master/photo5467476201279958341.jpg).
